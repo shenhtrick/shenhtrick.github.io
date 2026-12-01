@@ -36,6 +36,8 @@ His research interests mainly include:
 # 📝 Publications
 ### 2026
 ---
+-   ``AAAI 2027`` (<span style="color:red">CCF-A</span>) Yanxin Yang, Yuejun Jiao, Yonghao Yang, **Hao Shen**, Ming Hu, Wei Jiang, Mingsong Chen\*, [SafeRouter: Architecture-Agnostic Backdoor Detection for LLM Routers via Gradient-Free Trigger Inversion](). In Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2026-12.
+
 -   ``Information Sciences 2026`` (<span style="color:orange">CCF-B</span>) Yiheng Shen, Wei Zheng\*, Xiao Wei, **Hao Shen**, Xiang Chen, Guang Yange\*, [Quality over Quantity: Diversity-Aware Data Selection for Efficient Verilog Code Generation](). Information Sciences, Accepted, 2026-10.
 
 -   ``NeurIPS 2026`` (<span style="color:red">CCF-A</span>) Yuejun Jiao, Yanxin Yang, Boyu Wang, Yonghao Yang, **Hao Shen**, Mingsong Chen\*, [ DART: Zero-Shot Dual-Side Alignment Routing for LLM Performance-Cost Tradeoffs](). In Proceedings of Conference on Neural Information Processing Systems (NeurIPS), Accepted, 2026-09.
